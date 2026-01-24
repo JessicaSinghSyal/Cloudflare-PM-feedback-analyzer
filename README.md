@@ -1,12 +1,12 @@
 # Feedback Analyzer Dashboard
 
-A production-ready feedback analysis tool built for the Cloudflare PM Internship assignment. Aggregates customer feedback from multiple sources and uses AI to extract sentiment and themes.
+A production-ready feedback analysis tool. Aggregates customer feedback from multiple sources and uses AI to extract sentiment and themes.
 
-## 🚀 Live Demo
+## Live Demo
 
 **Deployed URL**: https://feedback-analyzer.jessicasinghsyalinternship.workers.dev
 
-## 🏗️ Architecture
+## Architecture
 
 This project uses 3 Cloudflare Developer Platform products:
 
@@ -25,7 +25,7 @@ This project uses 3 Cloudflare Developer Platform products:
 - Indexed for fast time-based queries
 - Fully managed with automatic backups
 
-## 📊 Features
+## Features
 
 - **Real-time Sentiment Analysis**: Automatically classifies feedback as positive, negative, or neutral
 - **Aggregated Insights**: Dashboard showing sentiment distribution, top categories, and urgent items
@@ -33,6 +33,6 @@ This project uses 3 Cloudflare Developer Platform products:
 - **Visual Dashboard**: Clean, responsive interface for PM decision-making
 - **Mock Data**: 12 realistic feedback scenarios across different sources
 
-## 🛠️ Technical Implementation
+## Technical Implementation
 
 ### Data Flow
